@@ -1,12 +1,12 @@
 export function PrivacyContent() {
   return (
     <>
-      <p className="tr-doc-meta">Last updated: September 2026 · Data controller: 6x7.gr</p>
+      <p className="tr-doc-meta">Last updated: December 2026 · Data controller: 6x7, CVR 46919505, Denmark</p>
 
       <section>
         <h2>Overview</h2>
         <p>
-          Translator at translator.6x7.gr (&quot;Service&quot;) is operated by 6x7.gr. This Privacy Policy
+          Translator at translator.6x7.gr (&quot;Service&quot;) is operated by 6x7 (CVR 46919505, Denmark). This Privacy Policy
           explains what personal data we collect, why we use it, how long we keep it, and your rights.
         </p>
       </section>
@@ -119,6 +119,7 @@ export function PrivacyContent() {
       <section>
         <h2>Contact</h2>
         <p>
+          6x7, CVR 46919505, Denmark<br />
           Privacy: <a href="mailto:privacy@6x7.gr">privacy@6x7.gr</a><br />
           Support: <a href="mailto:support@6x7.gr">support@6x7.gr</a>
         </p>
