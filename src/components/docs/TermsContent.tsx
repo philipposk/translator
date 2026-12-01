@@ -1,7 +1,7 @@
 export function TermsContent() {
   return (
     <>
-      <p className="tr-doc-meta">Last updated: September 2026 · Operator: 6x7.gr</p>
+      <p className="tr-doc-meta">Last updated: December 2026 · Operator: 6x7, CVR 46919505, Denmark</p>
 
       <section>
         <h2>1. Agreement</h2>
@@ -113,14 +113,14 @@ export function TermsContent() {
       <section>
         <h2>12. Governing law</h2>
         <p>
-          These Terms are governed by the laws of Greece. Disputes shall be subject to the courts of
-          Athens, Greece, unless mandatory consumer protection law in your country provides otherwise.
+          These Terms are governed by the laws of Denmark. Disputes shall be subject to the courts of
+          Copenhagen, Denmark, unless mandatory consumer protection law in your country provides otherwise.
         </p>
       </section>
 
       <section>
         <h2>13. Contact</h2>
-        <p><a href="mailto:support@6x7.gr">support@6x7.gr</a></p>
+        <p>6x7, CVR 46919505, Denmark · <a href="mailto:support@6x7.gr">support@6x7.gr</a></p>
       </section>
     </>
   );
